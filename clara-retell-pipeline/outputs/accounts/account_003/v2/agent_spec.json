@@ -1,0 +1,6 @@
+{
+    "agent_name": "account_003_agent",
+    "voice_style": "professional",
+    "system_prompt": "Updated configuration after onboarding",
+    "version": "v2"
+}
